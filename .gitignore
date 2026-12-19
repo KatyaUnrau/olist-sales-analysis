@@ -1,0 +1,6 @@
+venv/
+data/
+olist.db
+.mypy_cache/
+.ipynb_checkpoints/
+__pycache__/
